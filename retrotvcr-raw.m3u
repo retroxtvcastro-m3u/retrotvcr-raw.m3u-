@@ -17,8 +17,7 @@ http://190.14.10.19:16000/play/a04n/index.m3u8
 http://45.228.234.62:8000/play/a05x/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoZhDS0GrtS1PWWftlThcjL1anSzxHOFbFl5EtILXHfIIzPKKj0Fn3XHcrbDARmzBJHVi7yeKRJLeidJqFAeJiawmnim-NjgUhTH4RbOtk&s=10",AXN 4k MX 
 http://181.78.8.199:8000/play/a0cu/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE1s1wItfF2mKrqm1pHUYoN0r8HAKm8ZOppZl9MRWKtLBDhDH7uIQkztAE&s=10",SUPERCABLETV FHD
-http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="",
 
 #EXTINF:-1 tvg-logo="",
